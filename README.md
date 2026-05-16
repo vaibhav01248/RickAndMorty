@@ -104,7 +104,5 @@ project stays dependency-free.
 - Persist a favourites *snapshot* of `Character` (name, image) so the
   favourites list works fully offline, not just IDs.
 - A "Favourites" tab — the storage already exists, just need the screen.
-- Replace the in-house snapshot test with `pointfreeco/swift-snapshot-testing`
-  for proper diffing.
 - UI tests for the search → result → detail flow.
 - Pull-to-refresh on the detail screen for episodes.
